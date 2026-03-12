@@ -2319,7 +2319,7 @@ class _ManageCitiesPageState extends State<ManageCitiesPage> {
                       color: Colors.white.withValues(alpha: 0.15)),
                   const SizedBox(height: 16),
                   Text(
-                    'No saved cities yet.\nTap + to add one.',
+                      'No saved cities yet.',
                     textAlign: TextAlign.center,
                     style: TextStyle(
                       fontSize: 16,
